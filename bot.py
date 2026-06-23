@@ -22,7 +22,7 @@ async def on_ready():
     print(f"Logged in as {client.user}")
     send_message.start()
 
-@tasks.loop(minutes=20)
+@tasks.loop(minutes=10)
 async def send_message():
     channel = client.get_channel(CHANNEL_ID)
 
